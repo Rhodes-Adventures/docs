@@ -1,0 +1,23 @@
+[book]
+title = "Rhodes Adventures ERP documentation"
+authors = ["Luka Leer"]
+src = "docs"
+language = "en"
+multilingual = false
+
+[preprocessor.alerts]
+
+[preprocessor.mermaid]
+
+[output.html]
+theme = "theme"
+smart-punctuation = true
+git-repository-url = "https://github.com/rhodes-adventures/docs"
+edit-url-template = "https://github.com/rhodes-adventures/docs/edit/main/{path}"
+# site-url = TODO
+additional-css = ["theme/pagetoc.css"]
+additional-js = [
+	"theme/pagetoc.js",
+	"theme/mermaid-11.11.0.min.js",
+	"theme/init.js",
+]
